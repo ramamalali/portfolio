@@ -1,7 +1,7 @@
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  base: "/portfolio-global/", 
+  base: "/portfolio/", 
   build: {
     cssCodeSplit: true,
     rollupOptions: {
